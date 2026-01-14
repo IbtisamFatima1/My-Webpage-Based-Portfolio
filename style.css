@@ -1,0 +1,54 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+}
+
+
+.sidebar {
+    background-color: #0b4d45;
+}
+
+
+.profile-img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid white;
+}
+
+
+.section-title {
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+
+.skill-bar {
+    width: 100%;
+    height: 5px;
+    background-color: rgba(255,255,255,0.3);
+    position: relative;
+}
+
+.skill-bar::after {
+    content: "";
+    position: absolute;
+    width: 60%;
+    height: 100%;
+    background-color: white;
+}
+
+.skill-bar-e {
+    width: 100%;
+    height: 5px;
+    background-color: rgba(255,255,255,0.3);
+    position: relative;
+}
+
+.skill-bar-e::after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: white;
+}
